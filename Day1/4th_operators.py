@@ -11,3 +11,10 @@ f= 10==5
 print(d)
 print(e)
 print(f)
+#Logical operators
+g= True or False
+h= True and False
+i= True and not False
+print(g)
+print(h)
+print(i)
