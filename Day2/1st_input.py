@@ -1,0 +1,7 @@
+a = input("Enter a number: ")
+b = input("Enter b number: ")
+c = input("Enter c number: ")
+print("The value of a is: ", a)
+print("The value of b is: ", b)
+print("The value of c is: ", c)
+print("The sum of a, b and c is: ", int(a) + int(b) + int(c))
