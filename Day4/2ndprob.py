@@ -1,0 +1,17 @@
+marks=[]
+f1=int(input("Enter 1st marks here:"))
+marks.append(f1)
+f2=int(input("Enter 2nd marks here:"))
+marks.append(f2)
+f3=int(input("Enter 3rd marks here:"))
+marks.append(f3)
+f4=int(input("Enter 4th marks here:"))
+marks.append(f4)
+f5=int(input("Enter 5th marks here:"))
+marks.append(f5)
+f6=int(input("Enter 6th marks here:"))
+marks.append(f6)
+f7=int(input("Enter 7th marks here:"))
+marks.append(f7)
+marks.sort
+print(marks)
