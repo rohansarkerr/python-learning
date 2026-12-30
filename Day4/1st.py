@@ -1,0 +1,10 @@
+a = (1,10,850,1000,False,"Rohan","Python")
+print(a)
+print(type(a))
+print(a[5])
+print(a.count("Rohan"))
+print(len(a))
+
+t = (50,60,20,30,40,58,85,65,45,75,35,95,100)
+print(sorted(t))
+print(t.index(58))
